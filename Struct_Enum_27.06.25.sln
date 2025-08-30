@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Struct_Enum_27.06.25", "Struct_Enum_27.06.25.csproj", "{3A8C3B02-5560-40B0-8A19-C7ED2E769398}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A8C3B02-5560-40B0-8A19-C7ED2E769398}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A8C3B02-5560-40B0-8A19-C7ED2E769398}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A8C3B02-5560-40B0-8A19-C7ED2E769398}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A8C3B02-5560-40B0-8A19-C7ED2E769398}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11946332-A6AA-4C0F-8B9C-33A8963D2F23}
+	EndGlobalSection
+EndGlobal
